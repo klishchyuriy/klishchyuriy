@@ -1,31 +1,47 @@
-## 👋 Hey, I'm Yuriy Klishch
+# Hi, I'm Yuriy Klishch 👋
 
-I'm a web developer passionate about building innovative and efficient solutions. Programming has always been my passion. I first started learning it during my years in IT Step Academy, where I gained a solid foundation in Python, C, and C++. After completing my studies, I decided to specialize in web development. Following a few specialized courses, I have honed my skills and am now seeking opportunities to apply my knowledge in a professional setting. Currently, I'm majoring in Software Engineering and Business Analysis at [KSE](https://university.kse.ua/en). Beyond my technical pursuits, I maintain active engagement in various activities within my university community.
+Web developer and systems analyst from Kyiv, moving into **AI development** and **cybersecurity**.
+I build fast websites and online stores end to end: from data and backend to design, SEO and launch.
 
-### 📫 How to Reach Me?
-[![Telegram Badge](https://img.shields.io/badge/-klishchyuriy-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/klishchyuriy)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:yuriyklyshch@gmail.com)
+- 🎓 Final-year student at **KNEU** (Kyiv National Economic University), System Analysis & Data Science
+- 💼 2+ years building websites and online stores for clients
+- 🛡️ Hands-on security testing of web and mobile applications
+- 🤖 Exploring AI agents, LLM-powered tools and automation
 
-### 🛠️ My Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c%23&logoColor=white)
+## 🚀 Projects
 
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+**Klishch Aesthetics** — multi-brand online store for professional aesthetic medicine products
+Astro · TypeScript · React · Cloudflare Workers + D1 · Python data pipeline · PWA · Telegram order bot
+
+**[Pinhvi](https://pinhvi.com.ua)** — website for a private kindergarten in Kyiv
+Astro · TypeScript · Cloudflare Workers + D1 · Telegram mini-CRM · Workers AI assistant
+
+## 🛠️ Tech Stack
+
+**Web:**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+
+**Backend & Cloud:**
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Terminal](https://img.shields.io/badge/Terminal-4D4D4D?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
----
+**Data & AI:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-### Some Statistics
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=klishchyuriy&layout=compact&theme=dark&bg_color=000000)
-![Profile Views](https://komarev.com/ghpvc/?username=klishchyuriy&color=000000&style=for-the-badge)
-![Yuriy's GitHub stats](https://github-readme-stats.vercel.app/api?username=klishchyuriy&show_icons=true&theme=dark&bg_color=000000)
+**Mobile:**
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
----
+**Also:** C++, C#, .NET, Terminal
 
-### Key Highlights
-- **Personal Projects**: Enthusiastically working on a variety of personal projects, including the development of new websites and applications. These projects showcase my ability to create functional and aesthetically pleasing digital solutions.
-- **Public GitHub Management**: I responsibly manage my GitHub repositories, sharing my work publicly to showcase my capabilities to IT companies. By presenting these projects, I aim to demonstrate my skills and secure potential job opportunities.
-- **Continuous Learning**: Committed to lifelong learning, I relentlessly pursue new knowledge and skills. By staying abreast of the latest technological advancements and industry trends, I ensure that my expertise remains cutting-edge and relevant.
+## 📫 Contact
+
+[![Telegram](https://img.shields.io/badge/Telegram-klishchyuriy-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/klishchyuriy)
+[![Gmail](https://img.shields.io/badge/Gmail-Email_me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-klishchyuriy-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/klishchyuriy)
+
+![Profile views](https://komarev.com/ghpvc/?username=klishchyuriy&color=555555&style=flat)
