@@ -11,12 +11,12 @@ I build products end to end, from backend and data to design and launch, and I t
 
 ## 🚀 Projects
 
-**Klishch Aesthetics** — multi-brand online store for professional aesthetic medicine products
-Astro · TypeScript · React · Hono · Cloudflare Workers + D1 · OpenAPI · Python data pipeline · Playwright · GitHub Actions
+**Klishch Aesthetics** — multi-brand online store for professional aesthetic medicine products<br>
+`Astro · TypeScript · React · Hono · Cloudflare Workers + D1 · OpenAPI · Python · Playwright · GitHub Actions`<br>
 Security by design: supply chain hardening, rate limiting, CORS, anti-spam, PII masking
 
-**[Pinhvi](https://pinhvi.com.ua)** — website for a private kindergarten in Kyiv
-Astro · TypeScript · Cloudflare Workers + D1 · Telegram mini-CRM · Workers AI assistant
+**[Pinhvi](https://pinhvi.com.ua)** — website for a private kindergarten in Kyiv<br>
+`Astro · TypeScript · Cloudflare Workers + D1 · Telegram mini-CRM · Workers AI assistant`
 
 ## 🛡️ Security
 
@@ -43,9 +43,9 @@ Astro · TypeScript · Cloudflare Workers + D1 · Telegram mini-CRM · Workers A
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Security:**
-![OWASP](https://img.shields.io/badge/OWASP_MASVS-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![OWASP MASVS](https://img.shields.io/badge/OWASP_MASVS-1F2937?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Frida](https://img.shields.io/badge/Frida-EF6456?style=for-the-badge&logoColor=white)
+![Frida](https://img.shields.io/badge/Frida-EF6456?style=for-the-badge)
 ![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)
 
 **Data & AI:**
