@@ -43,7 +43,7 @@ Security by design: supply chain hardening, rate limiting, CORS, anti-spam, PII 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Security:**
-![OWASP MASVS](https://img.shields.io/badge/OWASP_MASVS-1F2937?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP%20MASVS-4B5563?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Frida](https://img.shields.io/badge/Frida-EF6456?style=for-the-badge)
 ![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)
